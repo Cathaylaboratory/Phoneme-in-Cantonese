@@ -1,0 +1,105 @@
+# Entries with initial 'tr' from Đại Việt Quóc Yâm Țụ̆ Vội
+# Total matching entries: 80
+# Source: oatnguquocnguti.yaml
+#Đại Việt Quóc Yâm Țụ̆ Vội大粵國音字匯
+#Țóc-chẻ: Vòng Vân Hạu
+#Bản bủn: 29/3/2026
+#Ni-có Đại Việt Quóc Yâm Țụ̆ Vội sưu nạp chỏ 4808 có sường-dụng hón-țụ̆ ké Việt Ngữ Quóc Ngữ Țụ̆ thung-dụng bản-bủn ké chính-ŧẻ.
+#收錄4808個常用漢字嘅通用版本嘅正寫
+#Ni-có thung-dụng bản-bủn ké Việt Țụ̆ kiết-họp chỏ Quỏng-Châu, Thòi-San, Hâm-Châu, Đạm-Châu đẳng đẳng đỵ phong ké Việt Ngữ phát yâm, țạu sình yât có nằng cấu lịnh ŧỏ-dữu Việt Ngữ hẩu-yâm đô nằng cấu việt-đục ké mằn-țụ̆
+#結合廣州話台山話欽州話儋州話等等地方嘅粵語口音，造成一套能夠令所有人讀曉嘅粵語文字
+#Ni-có thung-dụng bản-bủn ké chính-ŧẻ chử-yếu châm-đúi cẩn hón-ngữ ŧương-quan ké txŭ̀-ngữ thùng cóc-chủng Việt Ngữ phóng ngồn nhập miện hỷ nguyền ŧương-thùng ké txŭ̀-ngữ
+#呢個版本主要針對漢字詞同各地粵語嘅同源詞
+#Ni-có bản-bủn dịch đô sưu-nạp chỏ yât bộ-phận sường-dụng ké đỵ-đạu Việt Ngữ đục-yâm
+#呢個版本亦都收錄咗一部份常用嘅地道粵語讀音
+#Ni-có phong-ón pái-xừ chỏ yât-đi dụng-lậy yâm-dịch ngọi-lòi txŭ̀-ngữ ŧiên chi xản-sanh ké hón-țụ̆ phát yâm lụi-hình thùng dừu-ư đo-yâm-țiết txŭ̀-ngữ chung biến-điệu nhì xản-sanh ké hón-țụ̆ phát-yâm cỏi-biến
+#呢個方案排除咗一啲用於音譯外來詞語先至產生嘅漢字發音類型同由於多音節詞語中變調而產生嘅漢字發音改變
+#Đan-țụ̆ ké biến-điệu thùng sường-dụng sịch-bẩn thùng mặt-bẩn ké biến-điệu y-nhiền đăc đáu sưu-nạp.
+#單字嘅變調同常用食品物品嘅變調依然得到收納
+#Ni-có phong-ón thùng cóc đỵ Việt Ngữ đong đỵ ké hẩu-yâm ké sỉ-dụng m̀ xung-đột.
+#呢個版本同各地粵語方言口音嘅使用唔衝突
+#"/" biểu sị "/" ni-có țị txiền-biên ké phát yâm hệ y-ka ké Việt Ngữ chủ-lừu ké phát yâm, "/" hậu biên ké chính ŧẻ hệ cân-cự củ-đọi Việt Ngữ ké phát yâm hệ thùng thui-đoán ké phát yâm.
+#"/"表示"/"前邊嘅發音係依家粵語主流嘅發音，"/"後邊嘅正寫係根據古代粵語嘅發音系統推斷嘅發音
+#Instagram:cantonese_chuquocngu
+#Email: goetiansoc@proton.me
+
+中	 chung/trung 	 chúng 
+仲	 chụng/trụng
+住	 chự/trự
+佇	 xữ/trữ
+側	 chăc/trăc
+債	 chái/trái 
+傳	 chuọn/truọn 	 xoàn/truòn 
+兆	 siệu 	chiệu/triệu
+助	 chọ/trọ 
+呈	 xình/trình 
+哲	 chiết/triết 
+壯	 chóng/tróng 	 chọng/choáng 
+妝	 chong/trong 
+妯	 chục/trục 	 sục 	 xưu 
+宙	 chựu/trựu 
+寨	 chại/trại 
+展	 chiển/triển 
+崢	 chanh/tranh 	 chăng/trăng 	
+帳	 chướng/trường 
+幀	 chính 	 chinh/trinh	chân
+張	 chương/trương 
+徵	 chinh/trinh 	 chỉ 
+懲	 xình/trình 
+擇	 chạch/trạch 
+智	 chí/trí 
+朝	 chiêu/triều	 xiều 
+查	 cha/tra 	 xà 
+楨	 chinh/trinh 
+治	 chị/trị 	
+浙	 chiết/triết 
+湛	 chám/trám 	 xầm/trầm 	 đam 
+潮	 xiều/triều 
+澤	 chạch/trạch 	
+濯	 chạo/trạo 	 chọc/trọc 
+爭	 chanh/tranh 	 chăng 	 xanh 
+狀	 chọng/trọng 
+猙	 chanh/tranh 	 chăng 
+珍	 chân/trân 
+知	 chi/tri 	 đy 
+禎	 chinh/trinh 
+程	 xình/trình 
+竹	 chuc/truc 
+竺	 chuc/truc 
+箏	 chanh/tranh 	 chăng 
+築	 chuc/truc 
+翟	 chạch/trạch 	 địch 
+臻	 chuân 	 chân 	 trân 
+茶	 xà/trà 
+莊	 chong/trong 
+蜇	 chiết/triết 
+衷	 chung/trung 	 xung 
+裝	 chong/trong 
+褚	 chử/trử 	 xử 	 xữ 
+詛	 chó/tró 	 chủi 
+豬	 chư/trư 
+貞	 chinh/trinh 
+責	 chách/trách 	
+貯	 chử/trử 	 xữ/trữ 
+趙	 chiệu/triệu 	 thiễu 
+踟	 xì/trì 
+躊	 xừu/trừu 
+軸	 chục/trục 
+逐	 chục/trục 	đục	
+遲	 xì/trì 
+鄒	 châu/trâu 
+鄭	 chiệng 	 chịnh/trịnh 
+鄹	 châu/trâu 
+重	 chụng/trung 	 xùng/trùng 	 xũng 
+鐲	 chuc/truc 	 chục 
+長	 chưởng/trươngr 	 chượng/trượng 	 xường/trường 
+阻	 chỏ/trỏ 
+陣	 chận/trận 
+除	 chự/trự 	 xừ/trừ 	
+陳	 xần/trần 
+雉	 chị/trị 
+馳	 xì/trì 
+駐	 chứ/trứ 
+鴆	 chậm/trậm 
+黜	 chuât/truât 	 xuât 
+齜	 chi/tri 	 txi 
